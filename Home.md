@@ -5,7 +5,7 @@ Looking for information on transportation data?  Our primary repositories of inf
 ## Project Roadmap
 In a meeting with our PBOT contact, Emily, in late 2016, we outlined the overarching goals for the project, as well as where some of the data would be coming from.  [This document](https://docs.google.com/document/d/1yunNGCOU8reSr4d2puVqTVsWX9AOBr9tLBOvjKEdeyI/edit?usp=sharing) is a good place to start.
 
-This wiki page will have a continually updated list of weekly goals for the project.  Keep an eye on this page to see what we need help with most urgently.
+[This wiki page](https://github.com/hackoregon/transportation-backend/wiki/Weekly-Goals) will have a continually updated list of weekly goals for the project.  Keep an eye on this page to see what we need help with most urgently.
 
 
 ## Data Sources
