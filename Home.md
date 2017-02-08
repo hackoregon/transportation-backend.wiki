@@ -1,6 +1,4 @@
-# Welcome to the transportation-backend wiki!
-
-Looking for information on transportation data?  Our primary repositories of information, scripts, and data are this GitHub repository and the Transportation team's [Google Drive folder](https://drive.google.com/drive/folders/0Byy4RAOeNM0ydG9ZZEFaNjJKUlE?usp=sharing).  
+# Welcome to the transportation-backend wiki! 
 
 ## Overall project goals
 * Check out the transportation [repo](https://github.com/hackoregon/transportation) and [wiki](https://github.com/hackoregon/transportation/wiki), which are being used for planning.
